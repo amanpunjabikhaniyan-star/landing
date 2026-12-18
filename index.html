@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digi Tool Store</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0b1b3b;
+    --dark: #121428;
+    --cyan: #19c3e6;
+    --gold: #c9a048;
+    --muted: #5b6b86;
+    --bg: #f7f9fc;
+  }
+  body {
+    font-family: "Segoe UI", -apple-system, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+  }
+  .top { background: var(--navy); height: 60px; }
+
+  /* Start free banner */
+  .free {
+    max-width: 1300px;
+    margin: -50px auto 0;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(11,27,59,.12);
+    padding: 26px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .free .left { display: flex; align-items: center; gap: 20px; }
+  .free .icon {
+    width: 55px; height: 55px; border-radius: 12px;
+    background: #e6f7fb; display: grid; place-items: center; font-size: 1.6rem;
+  }
+  .free h3 { font-size: 1.3rem; }
+  .free p { color: var(--muted); }
+  .join {
+    background: var(--navy); color: #fff; text-decoration: none;
+    padding: 16px 28px; border-radius: 10px; font-weight: 700;
+  }
+
+  /* Plans */
+  .plans-section { padding: 100px 16px 80px; text-align: center; }
+  .eyebrow { color: #0e8aa6; font-weight: 700; letter-spacing: .1em; font-size: .95rem; }
+  .plans-section h2 { font-size: 2.3rem; margin: 14px 0 60px; }
+  .grid {
+    max-width: 1280px; margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: left;
+    align-items: stretch;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid #e3e8f0;
+    border-radius: 20px;
+    padding: 36px;
+    position: relative;
+    display: flex; flex-direction: column;
+  }
+  .card .tag { font-weight: 700; letter-spacing: .05em; font-size: .95rem; color: #0e8aa6; }
+  .card .price { font-size: 3.2rem; font-weight: 800; margin: 18px 0 14px; }
+  .card .price small { font-size: 1rem; font-weight: 400; color: var(--muted); margin-left: 4px; }
+  .card .desc { color: var(--muted); line-height: 1.7; font-size: 1.05rem; padding-bottom: 24px; border-bottom: 1px solid #e3e8f0; }
+  .card ul { list-style: none; margin: 22px 0 30px; flex: 1; }
+  .card li { margin-bottom: 12px; font-size: 1.02rem; }
+  .card li::before { content: "✓ "; }
+  .btn {
+    display: block; text-align: center; text-decoration: none;
+    padding: 18px; border-radius: 10px; font-weight: 700; font-size: 1.05rem;
+    background: var(--navy); color: #fff; transition: transform .15s, opacity .15s;
+  }
+  .btn:hover { transform: translateY(-2px); opacity: .92; }
+
+  .card.pro { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .card.pro .tag { color: var(--cyan); }
+  .card.pro .desc { color: #cbd5e6; border-color: #24365e; }
+  .card.pro .price small { color: #9fb0cc; }
+  .card.pro .btn { background: var(--cyan); color: var(--navy); }
+  .badge {
+    position: absolute; top: -16px; left: 28px;
+    background: var(--cyan); color: var(--navy);
+    font-weight: 800; font-size: .85rem; letter-spacing: .05em;
+    padding: 8px 16px; border-radius: 999px;
+  }
+
+  .card.premium { background: var(--dark); border-color: var(--dark); color: #fff; }
+  .card.premium .tag { color: var(--gold); }
+  .card.premium .desc { color: #cbd5e6; border-color: #2a2d48; }
+  .card.premium .price small { color: #9fb0cc; }
+  .card.premium .btn { background: var(--gold); color: var(--navy); }
+
+  @media (max-width: 700px) {
+    .free { margin: -40px 16px 0; padding: 22px; }
+    .plans-section h2 { font-size: 1.8rem; }
+    .card { padding: 28px 24px; }
+  }
+</style>
+</head>
+<body>
+  <div class="top"></div>
+
+  <section class="free">
+    <div class="left">
+      <div class="icon">🎁</div>
+      <div>
+        <h3>Start free</h3>
+        <p>Join our Telegram channel for 2 free prompts and weekly AI tips.</p>
+      </div>
+    </div>
+    <a class="join" href="TELEGRAM_LINK_YAHAN" target="_blank" rel="noopener">Join Free</a>
+  </section>
+
+  <section class="plans-section">
+    <div class="eyebrow">CHOOSE YOUR PLAN</div>
+    <h2>Three ways to work with AI</h2>
+
+    <div class="grid">
+      <div class="card">
+        <div class="tag">AI STARTER</div>
+        <div class="price">₹9 <small>one-time</small></div>
+        <p class="desc">20 ready-to-copy prompts for writing, learning, business and productivity. Made for beginners.</p>
+        <ul>
+          <li>20 beginner-friendly prompts</li>
+          <li>Fields, examples &amp; follow-ups</li>
+          <li>27-page digital PDF</li>
+        </ul>
+        <a class="btn" href="https://rzp.io/rzp/AdocHuQJ" target="_blank" rel="noopener">Buy Now – ₹9</a>
+      </div>
+
+      <div class="card pro">
+        <span class="badge">MOST POPULAR</span>
+        <div class="tag">AI PROFESSIONAL</div>
+        <div class="price">₹105 <small>one-time</small></div>
+        <p class="desc">100 advanced prompts across 10 categories for content, business, marketing, code and research.</p>
+        <ul>
+          <li>100 prompts, 10 categories</li>
+          <li>Variables, examples &amp; output format</li>
+          <li>69-page digital PDF</li>
+        </ul>
+        <a class="btn" href="https://rzp.io/rzp/9o8iZvS" target="_blank" rel="noopener">Buy Now – ₹105</a>
+      </div>
+
+      <div class="card premium">
+        <div class="tag">SUPER INTELLIGENCE PREMIUM</div>
+        <div class="price">₹515 <small>one-time</small></div>
+        <p class="desc">30 advanced frameworks for AI thinking, research, strategy, agents and responsible AI use.</p>
+        <ul>
+          <li>30 frameworks, 12 topics</li>
+          <li>Scenarios, follow-ups &amp; verification</li>
+          <li>41-page digital PDF</li>
+        </ul>
+        <a class="btn" href="https://rzp.io/rzp/qFybyuIK" target="_blank" rel="noopener">Buy Now – ₹515</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
